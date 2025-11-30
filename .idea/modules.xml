@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/ArrayAssignments/ArrayAssignments.iml" filepath="$PROJECT_DIR$/ArrayAssignments/ArrayAssignments.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Recursion/Arrays/Arrays.iml" filepath="$PROJECT_DIR$/Recursion/Arrays/Arrays.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Practice/Arraysproblems/Arraysproblems.iml" filepath="$PROJECT_DIR$/Practice/Arraysproblems/Arraysproblems.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Recursion/Basic/Basic.iml" filepath="$PROJECT_DIR$/Recursion/Basic/Basic.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Binary_Search/Binary_Search.iml" filepath="$PROJECT_DIR$/Binary_Search/Binary_Search.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Binarysearch/Binarysearch.iml" filepath="$PROJECT_DIR$/Binarysearch/Binarysearch.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA+JAVA/Binarysearch2D/Binarysearch2D.iml" filepath="$PROJECT_DIR$/DSA+JAVA/Binarysearch2D/Binarysearch2D.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Practice/Bubble sort/Bubble sort.iml" filepath="$PROJECT_DIR$/Practice/Bubble sort/Bubble sort.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA+JAVA/DSA+JAVA.iml" filepath="$PROJECT_DIR$/DSA+JAVA/DSA+JAVA.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Desktop.iml" filepath="$PROJECT_DIR$/Desktop.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Recursion/LeetCodeDesign/LeetCodeDesign.iml" filepath="$PROJECT_DIR$/Recursion/LeetCodeDesign/LeetCodeDesign.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Linklist_Stack_Queue/Linklist_Stack_Queue.iml" filepath="$PROJECT_DIR$/Linklist_Stack_Queue/Linklist_Stack_Queue.iml" />
+      <module fileurl="file://$PROJECT_DIR$/OOP/OOP.iml" filepath="$PROJECT_DIR$/OOP/OOP.iml" />
+      <module fileurl="file://$PROJECT_DIR$/OOP_Practice/OOP_Practice.iml" filepath="$PROJECT_DIR$/OOP_Practice/OOP_Practice.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Questions/Questions.iml" filepath="$PROJECT_DIR$/Questions/Questions.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA+JAVA/Recursion/Recursion.iml" filepath="$PROJECT_DIR$/DSA+JAVA/Recursion/Recursion.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Searching Arrays/Searching Arrays.iml" filepath="$PROJECT_DIR$/Searching Arrays/Searching Arrays.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Recursion/Strings/Strings.iml" filepath="$PROJECT_DIR$/Recursion/Strings/Strings.iml" />
+      <module fileurl="file://$PROJECT_DIR$/patterns/patterns.iml" filepath="$PROJECT_DIR$/patterns/patterns.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA+JAVA/reccursion/reccursion.iml" filepath="$PROJECT_DIR$/DSA+JAVA/reccursion/reccursion.iml" />
+    </modules>
+  </component>
+</project>

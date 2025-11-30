@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Binarysearch2D/Binarysearch2D.iml" filepath="$PROJECT_DIR$/Binarysearch2D/Binarysearch2D.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA+JAVA.iml" filepath="$PROJECT_DIR$/DSA+JAVA.iml" />
+      <module fileurl="file://$PROJECT_DIR$/reccursion/reccursion.iml" filepath="$PROJECT_DIR$/reccursion/reccursion.iml" />
+    </modules>
+  </component>
+</project>
